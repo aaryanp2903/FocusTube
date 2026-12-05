@@ -1,0 +1,42 @@
+body {
+  width: 280px; margin: 0; padding: 14px 16px;
+  font: 13px/1.4 system-ui, Arial, sans-serif;
+  background: #f4f2ea; color: #1b2a22;
+}
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { font-size: 17px; margin: 0; }
+.status { margin: 6px 0 12px; color: #5b6b62; }
+.status.on { color: #2e7d32; font-weight: 600; }
+
+.field { display: block; font-weight: 600; margin-bottom: 12px; }
+.field input {
+  display: block; width: 100%; box-sizing: border-box; margin-top: 6px;
+  padding: 8px 10px; border: 1px solid #c9cfc6; border-radius: 8px; font-size: 13px;
+}
+
+.timer { display: flex; align-items: baseline; gap: 8px; margin-bottom: 12px; }
+#time { font-size: 28px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sub { color: #5b6b62; }
+
+#end {
+  width: 100%; padding: 9px; border: 0; border-radius: 8px;
+  background: #1f3d2c; color: #fff; font-weight: 600; cursor: pointer;
+}
+#end:hover { background: #2a5039; }
+
+footer { display: flex; justify-content: space-between; margin-top: 12px; color: #5b6b62; }
+footer a { color: #2e7d32; }
+
+/* Toggle switch */
+.switch { position: relative; width: 42px; height: 24px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider {
+  position: absolute; inset: 0; border-radius: 24px;
+  background: #c9cfc6; cursor: pointer; transition: .2s;
+}
+.slider::before {
+  content: ""; position: absolute; left: 3px; top: 3px;
+  width: 18px; height: 18px; border-radius: 50%; background: #fff; transition: .2s;
+}
+.switch input:checked + .slider { background: #2e7d32; }
+.switch input:checked + .slider::before { transform: translateX(18px); }

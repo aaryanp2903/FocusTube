@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Focus Mode",
+  "version": "1.0.0",
+  "description": "Hide Shorts, the home feed and suggested videos on YouTube while you study.",
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "YouTube Focus Mode",
+    "default_popup": "popup/popup.html"
+  },
+  "options_page": "options/options.html",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["shared/focus.js", "content/content.js"],
+      "css": ["content/hide.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "commands": {
+    "toggle-focus": {
+      "suggested_key": { "default": "Alt+Shift+F" },
+      "description": "Turn study mode on or off"
+    }
+  }
+}

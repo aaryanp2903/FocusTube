@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>YouTube Focus Mode – Settings</title>
+  <style>
+    body {
+      max-width: 520px; margin: 40px auto; padding: 0 20px;
+      font: 15px/1.5 system-ui, Arial, sans-serif; background: #f4f2ea; color: #1b2a22;
+    }
+    h1 { margin-bottom: 4px; }
+    p.hint { color: #5b6b62; margin-top: 0; }
+    label {
+      display: flex; gap: 12px; align-items: flex-start;
+      background: #fff; padding: 12px 14px; border-radius: 10px; margin: 8px 0; cursor: pointer;
+    }
+    input[type="checkbox"] { margin-top: 4px; width: 18px; height: 18px; accent-color: #2e7d32; }
+    small { display: block; color: #5b6b62; }
+    #saved { color: #2e7d32; height: 20px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Focus Mode settings</h1>
+  <p class="hint">These apply only while study mode is on. Changes save automatically.</p>
+
+  <label><input type="checkbox" data-key="hideShorts" />
+    <span>Hide Shorts<small>Shorts shelves, the sidebar link and Shorts in search results</small></span></label>
+
+  <label><input type="checkbox" data-key="redirectShorts" />
+    <span>Open Shorts as normal videos<small>A /shorts/ link opens in the regular player instead</small></span></label>
+
+  <label><input type="checkbox" data-key="hideHome" />
+    <span>Hide the home feed<small>The home page shows only the search bar</small></span></label>
+
+  <label><input type="checkbox" data-key="hideSuggestions" />
+    <span>Hide suggested videos<small>The list next to the video you're watching. Playlists stay visible.</small></span></label>
+
+  <label><input type="checkbox" data-key="hideEndScreen" />
+    <span>Hide end screens<small>The video wall and cards at the end of a video</small></span></label>
+
+  <label><input type="checkbox" data-key="hideComments" />
+    <span>Hide comments</span></label>
+
+  <label><input type="checkbox" data-key="showPanel" />
+    <span>Show goal and timer panel on YouTube</span></label>
+
+  <div id="saved"></div>
+
+  <script src="../shared/focus.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

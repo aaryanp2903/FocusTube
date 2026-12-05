@@ -1,0 +1,54 @@
+/* ============ SHORTS ============ */
+html[data-yfm-shorts] ytd-reel-shelf-renderer,
+html[data-yfm-shorts] ytd-rich-shelf-renderer[is-shorts],
+html[data-yfm-shorts] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html[data-yfm-shorts] grid-shelf-view-model:has(a[href^="/shorts/"]),
+html[data-yfm-shorts] ytm-shorts-lockup-view-model,
+html[data-yfm-shorts] ytm-shorts-lockup-view-model-v2,
+html[data-yfm-shorts] ytd-video-renderer:has(a[href^="/shorts/"]),
+html[data-yfm-shorts] ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html[data-yfm-shorts] ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html[data-yfm-shorts] ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+html[data-yfm-shorts] ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html[data-yfm-shorts] ytd-guide-entry-renderer:has(a[href^="/shorts"]),
+html[data-yfm-shorts] ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+html[data-yfm-shorts] ytd-mini-guide-entry-renderer:has(a[href^="/shorts"]) {
+  display: none !important;
+}
+
+/* ============ HOME FEED ============ */
+html[data-yfm-home] ytd-browse[page-subtype="home"] ytd-rich-grid-renderer,
+html[data-yfm-home] ytd-browse[page-subtype="home"] #chips-wrapper {
+  display: none !important;
+}
+
+html[data-yfm-home] ytd-browse[page-subtype="home"]::before {
+  content: "Focus mode is on. Search for what you came to learn.";
+  display: block;
+  padding: 140px 24px;
+  text-align: center;
+  font-size: 20px;
+  font-family: Roboto, Arial, sans-serif;
+  color: var(--yt-spec-text-secondary, #888);
+}
+
+/* ============ SUGGESTED VIDEOS (watch page) ============ */
+/* Playlists (#playlist) stay visible on purpose, since study playlists are useful. */
+html[data-yfm-suggestions] ytd-watch-flexy #related,
+html[data-yfm-suggestions] ytd-watch-next-secondary-results-renderer {
+  display: none !important;
+}
+
+/* ============ END SCREEN ============ */
+html[data-yfm-endscreen] .ytp-endscreen-content,
+html[data-yfm-endscreen] .videowall-endscreen,
+html[data-yfm-endscreen] .ytp-ce-element,
+html[data-yfm-endscreen] .ytp-autonav-endscreen-countdown-overlay,
+html[data-yfm-endscreen] .ytp-fullscreen-grid {
+  display: none !important;
+}
+
+/* ============ COMMENTS ============ */
+html[data-yfm-comments] ytd-comments#comments {
+  display: none !important;
+}

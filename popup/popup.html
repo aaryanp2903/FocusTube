@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Focus Mode</h1>
+    <label class="switch">
+      <input type="checkbox" id="toggle" />
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <p id="status" class="status">Study mode is off</p>
+
+  <label class="field">
+    Goal for this session
+    <input id="goal" type="text" maxlength="120" placeholder="e.g. Finish DSA lecture 4" />
+  </label>
+
+  <div class="timer">
+    <span id="time">00:00</span>
+    <span class="sub">this session</span>
+  </div>
+
+  <button id="end">End session</button>
+
+  <footer>
+    <span>This week: <strong id="week">0</strong> min</span>
+    <a href="#" id="settings">Settings</a>
+  </footer>
+
+  <script src="../shared/focus.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
